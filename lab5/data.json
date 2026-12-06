@@ -1,0 +1,38 @@
+{
+  "/cases": {
+    "get": {
+      "data": [
+        {
+          "name": "Жесткова Екатерина",
+          "company": "Т1",
+          "employment": "Стажировка"
+        },
+        {
+          "name": "Апергенов Дамир",
+          "company": "Т1",
+          "employment": "Стажировка"
+        },
+        {
+          "name": "Мартынюк Роман",
+          "company": "ВТБ",
+          "employment": "Стажировка"
+        },
+        {
+          "name": "Попов Игорь",
+          "company": "OpenCode",
+          "employment": "Стажировка"
+        },
+        {
+          "name": "Возможно, это ты",
+          "company": "Лучшая компания для тебя",
+          "employment": "Стажировка / неполная / полная занятость"
+        }
+      ]
+    }
+  },
+  "/applications": {
+    "post": {
+      "message": "Учебный POST-запрос получен mock-json-server"
+    }
+  }
+}
